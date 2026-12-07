@@ -7,13 +7,13 @@ import streamlit as st
 from streamlit_autorefresh import st_autorefresh
 
 from config import REFRESH_SECONDS
-from services import ai_service
-from services.audio_service import text_to_speech
-from services.reminder_service import (
+import ai_service
+from audio_service import text_to_speech
+from reminder_service import (
     get_today_doses, mark_taken, now, today_key, urdu_reminder_text,
 )
-from services.storage import add_medicine, delete_medicine, load_data
-from ui.styles import apply_styles
+from storage import add_medicine, delete_medicine, load_data
+from styles import apply_styles
 
 st.set_page_config(page_title="دوا یاد دہانی", page_icon="💊", layout="centered")
 apply_styles()
