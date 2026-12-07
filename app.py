@@ -34,7 +34,7 @@ with st.sidebar:
         "otherwise the browser may block automatic sound."
     )
 
-st.title("💊 دوا یاد دہانی")
+st.title("💊 Elder care ")
 st.caption(f"Time now: {now().strftime('%I:%M %p')}  |  {today_key()}")
 
 tab_today, tab_add, tab_ai = st.tabs(["📋 آج کی دوائیں", "➕ دوا شامل کریں", "🤖 مددگار"])
