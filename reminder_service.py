@@ -2,7 +2,7 @@
 from datetime import datetime
 
 from config import TIMEZONE
-from services.storage import save_data
+from storage import save_data
 
 
 def now() -> datetime:
