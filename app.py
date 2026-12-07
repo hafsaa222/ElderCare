@@ -15,7 +15,7 @@ from reminder_service import (
 from storage import add_medicine, delete_medicine, load_data
 from styles import apply_styles
 
-st.set_page_config(page_title="دوا یاد دہانی", page_icon="💊", layout="centered")
+st.set_page_config(page_title="ELDER CARE ", page_icon="💊", layout="centered")
 apply_styles()
 
 # Re-run the page every N seconds so reminders appear on time
