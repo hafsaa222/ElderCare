@@ -23,6 +23,10 @@ mkdir -p .streamlit && cp .streamlit/secrets.toml.example .streamlit/secrets.tom
 streamlit run app.py
 ```
 
+deployment
+
+https://eldercare-forall.streamlit.app/#dwa-yad-dhany 
+visit here 
 ## Deploy (Streamlit Community Cloud)
 1. Upload this folder to a GitHub repo (secrets.toml is in .gitignore - good).
 2. share.streamlit.io -> New app -> pick repo -> main file: app.py
